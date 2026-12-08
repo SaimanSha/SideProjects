@@ -1,7 +1,13 @@
 import java.util.random.RandomGenerator;
 
+public class ProgressBar {    
+    private int limit;
+    private int timer;
 
-public class Main {
+    public ProgressBar(int L, int T) {
+        this.limit = L;
+        this.timer = T;
+    }
     public static void main(String[] args) throws InterruptedException{
         System.out.print("||");
         RandomGenerator generator = RandomGenerator.getDefault();
@@ -17,3 +23,4 @@ public class Main {
         System.out.println("|| -- Loaded Terminal");
     }
 }
+

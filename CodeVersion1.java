@@ -1,6 +1,7 @@
 import java.util.random.RandomGenerator;
 import java.util.Scanner; // 1. Import the Scanner class
 
+// this some bullshit
 
 public class CodeVersion1 {
     public static void main(String[] args) throws InterruptedException {
